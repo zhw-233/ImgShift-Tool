@@ -33,3 +33,6 @@ tests/
 
 # vscode
 .vscode/
+
+# JetBrains
+.idea/
